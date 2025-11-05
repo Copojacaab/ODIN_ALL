@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 1. Function that takes one number and returns the number +7 -->
+    <script>
+        function add7(number){
+            return parseInt(number) + 7;
+        }
+    </script>
+    <!-- 2. Function that takes 2 number and returns their product -->
+     <script>
+        function multiply (first_factor, second_factor){
+            return parseInt(first_factor) * parseInt(second_factor);
+        }
+     </script>
+     <!-- 3. Function that tahes a string and returns the same string with only the first letter in UPCase -->
+      <script>
+        function capitalize (word_input){
+            let word_output = word_input.toLowerCase();
+            return word_output.charAt(0).toUpperCase() + word_output.slice(1);
+        }
+      </script>
+      <!-- 4. Function that returns the last letter of a string -->
+      <script>
+        function lastLetter (string_input){
+            let length = string_input.length;
+            return string_input.charAt(length - 1);
+        }
+      </script>
+</body>
+</html>

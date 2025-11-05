@@ -1,0 +1,29 @@
+body {
+    font-family: sans-serif;
+    max-width: 600px;
+    margin: 2rem auto;
+}
+
+.fizz {
+    color: #007bff;
+    font-weight: bold;
+}
+
+.buzz { 
+    color: #28a745;
+     font-weight: bold; 
+}
+
+.fizzbuzz {
+     color: #dc3545;
+      font-weight: bold;
+}
+
+ul { 
+    list-style-type: none;
+     padding: 0; 
+}
+
+li { padding: 4px 0;
+     border-bottom: 1px solid #eee;
+}
